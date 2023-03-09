@@ -286,20 +286,20 @@ use SRA run selector
 >>> download  SRR_Acc_List.txt
 
 
-# go to epaulard /
-dru@orca:[/scratch2/genomes/dru/Botryllus/RNAseq_mapping/hifiasm_mapping.2023-03-08/RodriguezD_RNAseq_2014]: cat download_sra.sh
-#!/usr/bin/env bash
-# download data from liste file
-#
-#
-# caution file does not contains the first SRA (already downloaded)
+`# go to epaulard /`
+`dru@orca:[/scratch2/genomes/dru/Botryllus/RNAseq_mapping/hifiasm_mapping.2023-03-08/RodriguezD_RNAseq_2014]: cat download_sra.sh`
+`#!/usr/bin/env bash`
+`# download data from liste file`
+`#`
+`#`
+`# caution file does not contains the first SRA (already downloaded)`
 
-#liste :
+`#liste :`
 
 
 
-file=SRR_Acc_List.txt
-cat $file | parallel -j 10 fasterq-dump --split-files {}
+`file=SRR_Acc_List.txt`
+`cat $file | parallel -j 10 fasterq-dump --split-files {}`
 
 
 
@@ -321,4 +321,4 @@ cat $file | parallel -j 10 fasterq-dump --split-files {}
 > > ``#  SRR1604835``
 > > ``# ...``
 
-# c'est tout !
+## c'est tout !
