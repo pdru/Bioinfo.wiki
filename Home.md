@@ -325,5 +325,7 @@ use SRA run selector
 ## compresser les fastq : 
 `for i in *fastq;do echo $i;gzip $i;done`
 SRR1604821_1.fastq ...
+## parallel command...
+ls *fastq |parallel -j 20 gzip {}
 
 ## c'est tout !
