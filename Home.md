@@ -321,4 +321,9 @@ use SRA run selector
 > > ``#  SRR1604835``
 > > ``# ...``
 
+
+## compresser les fastq : 
+`for i in *fastq;do echo $i;gzip $i;done`
+SRR1604821_1.fastq ...
+
 ## c'est tout !
